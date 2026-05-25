@@ -1,0 +1,80 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter and notebook checkpoints
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Matplotlib/font caches
+.matplotlib/
+
+# Kaggle credentials and downloaded archives
+kaggle.json
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Dataset files: keep folder placeholders only
+data/raw/**
+!data/raw/
+!data/raw/.gitkeep
+
+data/processed/**
+!data/processed/
+!data/processed/.gitkeep
+
+# Trained model artifacts
+models/**
+!models/
+!models/.gitkeep
+
+# Generated metrics and visual outputs
+outputs/figures/**
+!outputs/figures/
+!outputs/figures/.gitkeep
+
+outputs/metrics/**
+!outputs/metrics/
+!outputs/metrics/.gitkeep
+
+# Keep the human-editable results summary
+!outputs/RESULTS.md
+
+# Large ML experiment artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+
+# Logs
+*.log
+runs/
+wandb/
+lightning_logs/
